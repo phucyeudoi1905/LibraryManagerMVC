@@ -1,0 +1,46 @@
+@model IEnumerable<LIBRARYMANAGERMVC_2213795.Data.Entities.Book>
+
+<h2>Books</h2>
+
+<form asp-action="Index" method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <select name="categoryId" class="form-select" asp-items="ViewBag.Categories">
+            <option value="">-- All Categories --</option>
+        </select>
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-secondary">Filter</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Clear</a>
+        <a asp-action="Create" class="btn btn-primary">Create New</a>
+    </div>
+</form>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Year</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Author</td>
+            <td>@item.Category?.CategoryName</td>
+            <td>@item.PublishedYear</td>
+            <td>
+                <a asp-action="Details" asp-route-id="@item.BookId">Details</a> |
+                <a asp-action="Edit" asp-route-id="@item.BookId">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@item.BookId">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+ </table>
+
+

@@ -1,0 +1,45 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/LibraryManagerMVC_2212407.sln"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "publish",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "publish",
+                "${workspaceFolder}/LibraryManagerMVC_2212407.Web/LibraryManagerMVC_2212407.Web.csproj",
+                "-c",
+                "Release",
+                "-o",
+                "${workspaceFolder}/out"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "watch",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "watch",
+                "run",
+                "--project",
+                "${workspaceFolder}/LibraryManagerMVC_2212407.Web/LibraryManagerMVC_2212407.Web.csproj"
+            ]
+        }
+    ]
+}
+
+

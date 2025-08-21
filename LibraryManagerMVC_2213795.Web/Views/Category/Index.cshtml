@@ -1,0 +1,27 @@
+@model IEnumerable<LIBRARYMANAGERMVC_2213795.Web.Controllers.CategoryController.CategoryListItem>
+
+<h2>Categories</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Books</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.CategoryName</td>
+            <td>@item.BookCount</td>
+            <td>
+                <a asp-controller="Book" asp-action="Index" asp-route-categoryId="@item.CategoryId" class="btn btn-sm btn-outline-primary">View Books</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+

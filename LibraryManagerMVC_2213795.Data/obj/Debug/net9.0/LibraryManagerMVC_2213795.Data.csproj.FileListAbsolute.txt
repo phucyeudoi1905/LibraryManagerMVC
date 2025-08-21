@@ -1,0 +1,14 @@
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\bin\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.deps.json
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\bin\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.runtimeconfig.json
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\bin\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.dll
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\bin\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.pdb
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.csproj.AssemblyReference.cache
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.AssemblyInfoInputs.cache
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.AssemblyInfo.cs
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.csproj.CoreCompileInputs.cache
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.dll
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\refint\LIBRARYMANAGERMVC_2213795.Data.dll
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LIBRARYMANAGERMVC_2213795.Data.pdb
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\LibraryManagerMVC_2213795.Data.genruntimeconfig.cache
+D:\web\PTW\KTGK\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795\LibraryManagerMVC_2213795.Data\obj\Debug\net9.0\ref\LIBRARYMANAGERMVC_2213795.Data.dll

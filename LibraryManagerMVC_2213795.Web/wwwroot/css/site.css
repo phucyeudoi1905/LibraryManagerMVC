@@ -1,0 +1,77 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #f8a8c4;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* Pastel theme */
+:root {
+  --pastel-pink: #f8c8dc;
+  --pastel-rose: #f497b5;
+  --pastel-mint: #b8e0d2;
+  --pastel-lavender: #c7b8ea;
+  --pastel-cream: #fff1f7;
+  --text-color: #5a5a5a;
+}
+
+body {
+  background: var(--pastel-cream);
+  color: var(--text-color);
+}
+
+.btn-primary {
+  background-color: var(--pastel-rose);
+  border-color: var(--pastel-rose);
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: #f284a6;
+  border-color: #f284a6;
+}
+
+.btn-secondary {
+  background-color: var(--pastel-mint);
+  border-color: var(--pastel-mint);
+  color: #245d52;
+}
+.btn-secondary:hover {
+  background-color: #a6d7c7;
+  border-color: #a6d7c7;
+}
+
+a, .nav-link, .btn-link {
+  color: #e07aa4;
+}
+a:hover, .nav-link:hover, .btn-link:hover {
+  color: #cf5e8e;
+}
+
+.form-control:focus, .form-check-input:focus {
+  border-color: #f8a8c4;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}

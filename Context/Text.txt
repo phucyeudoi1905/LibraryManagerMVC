@@ -1,0 +1,4 @@
+1. "Em giải thích Code First workflow?"
+2. "Sự khác biệt giữa ViewBag và ViewData?"
+3. "Cách setup relationship trong Entity Framework?"
+4. "Demo chức năng CRUD và giải thích validation"
